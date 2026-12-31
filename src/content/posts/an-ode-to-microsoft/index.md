@@ -41,8 +41,18 @@ In my final year on Azure Sphere, I looked around and saw GitHub Agentic Workflo
 
 Finally, I spent many hackathons building cool projects and filming funny videos to "sell" them. Each of these projects won several prizes in the company hackathon.
 
-[Agentic Pipeline Triage](https://youtu.be/b04p_HJR4Tc)
-[The Intelligent Lighting system](https://youtu.be/27MqQL4Oecw)
-[ado-aw](https://youtu.be/cb6WPiRrRGI)
+### ado-aw
+
+<iframe src="https://www.youtube-nocookie.com/embed/cb6WPiRrRGI" title="ado-aw" width="560" height="315" style="width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+### The Intelligent Lighting system
+
+<iframe src="https://www.youtube-nocookie.com/embed/27MqQL4Oecw" title="The Intelligent Lighting system" width="560" height="315" style="width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+### Agentic Pipeline Triage
+
+<iframe src="https://www.youtube-nocookie.com/embed/b04p_HJR4Tc" title="Agentic Pipeline Triage" width="560" height="315" style="width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0;" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
+
 
 

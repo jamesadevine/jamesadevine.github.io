@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">An Ode to Microsoft</title>
+  <desc id="description">An illustrated engineering workbench with a micro:bit-inspired LED board, connected sensor modules, a chip, and a notebook of circuit sketches. Microsoft's four colours appear above the bench.</desc>
+  <defs>
+    <linearGradient id="paper" x2="0" y2="1">
+      <stop stop-color="#faf8f2" />
+      <stop offset="1" stop-color="#eee8dc" />
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffdd91" stop-opacity=".4" />
+      <stop offset="1" stop-color="#ffdd91" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#708a83" stroke-opacity=".12" />
+    </pattern>
+    <pattern id="leds" width="23" height="23" patternUnits="userSpaceOnUse">
+      <rect x="7" y="7" width="9" height="9" rx="2" fill="#48525b" />
+    </pattern>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#273833" flood-opacity=".16" />
+    </filter>
+    <g id="socket">
+      <rect width="28" height="22" rx="4" fill="#edf0e7" />
+      <rect x="6" y="6" width="16" height="10" rx="2" fill="#243a3b" />
+    </g>
+  </defs>
+  <rect width="1200" height="630" fill="url(#paper)" />
+  <ellipse cx="960" cy="170" rx="420" ry="300" fill="url(#light)" />
+  <!-- A quiet brand motif, separate from the engineering objects. -->
+  <g transform="translate(554 64)">
+    <rect width="42" height="42" fill="#f25022" />
+    <rect x="50" width="42" height="42" fill="#7fba00" />
+    <rect y="50" width="42" height="42" fill="#00a4ef" />
+    <rect x="50" y="50" width="42" height="42" fill="#ffb900" />
+  </g>
+  <!-- Faint signal paths connect the research themes. -->
+  <g fill="none" stroke="#c5cdbf" stroke-width="2">
+    <path d="M138 178H310L346 142H470M730 143H862L900 181H1060" />
+    <path d="M167 550H315L352 587H773L810 550H1035" />
+    <circle cx="138" cy="178" r="5" /><circle cx="1060" cy="181" r="5" />
+    <circle cx="167" cy="550" r="5" /><circle cx="1035" cy="550" r="5" />
+  </g>
+  <!-- The work surface and cutting mat. -->
+  <rect x="80" y="207" width="1040" height="323" rx="24" fill="#d9dfcf" filter="url(#shadow)" />
+  <rect x="80" y="207" width="1040" height="323" rx="24" fill="url(#grid)" />
+  <rect x="100" y="227" width="1000" height="283" rx="12" fill="none" stroke="#879a89" stroke-opacity=".4" />
+  <!-- Wired, modular physical computing: loosely inspired by Jacdac. -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M404 363C468 363 460 457 535 457H623C677 457 656 359 722 359" stroke="#263d40" stroke-width="12" />
+    <path d="M404 360C468 360 460 454 535 454H623C677 454 656 356 722 356" stroke="#f2b63e" stroke-width="5" />
+    <path d="M590 320C623 258 696 263 741 291" stroke="#263d40" stroke-width="10" />
+    <path d="M590 318C623 256 696 261 741 289" stroke="#00a4ef" stroke-width="4" />
+  </g>
+  <!-- An LED-matrix development board with a glowing heart. -->
+  <g transform="translate(208 271) rotate(-8 100 90)" filter="url(#shadow)">
+    <rect width="202" height="181" rx="17" fill="#26343e" />
+    <path d="M20 20H70M133 20H181M20 142H181" fill="none" stroke="#6d8a83" stroke-width="2" />
+    <rect x="85" y="-8" width="32" height="23" rx="3" fill="#b9c5c6" />
+    <rect x="93" y="-3" width="16" height="10" rx="2" fill="#48545e" />
+    <rect x="46" y="29" width="115" height="115" fill="url(#leds)" />
+    <g fill="#f25022">
+      <rect x="53" y="36" width="9" height="9" rx="2" /><rect x="76" y="36" width="9" height="9" rx="2" />
+      <rect x="122" y="36" width="9" height="9" rx="2" /><rect x="145" y="36" width="9" height="9" rx="2" />
+      <rect x="53" y="59" width="9" height="9" rx="2" /><rect x="76" y="59" width="9" height="9" rx="2" />
+      <rect x="99" y="59" width="9" height="9" rx="2" /><rect x="122" y="59" width="9" height="9" rx="2" />
+      <rect x="145" y="59" width="9" height="9" rx="2" /><rect x="76" y="82" width="9" height="9" rx="2" />
+      <rect x="99" y="82" width="9" height="9" rx="2" /><rect x="122" y="82" width="9" height="9" rx="2" />
+      <rect x="99" y="105" width="9" height="9" rx="2" />
+    </g>
+    <g fill="#bfc6c6" stroke="#111f28" stroke-width="4">
+      <circle cx="23" cy="86" r="12" /><circle cx="179" cy="86" r="12" />
+    </g>
+    <g fill="#d7b964">
+      <path d="M20 156H43V181H20ZM55 156H78V181H55ZM90 156H113V181H90ZM125 156H148V181H125ZM160 156H183V181H160Z" />
+    </g>
+    <g fill="#26343e"><circle cx="31" cy="165" r="5" /><circle cx="101" cy="165" r="5" /><circle cx="171" cy="165" r="5" /></g>
+  </g>
+  <!-- Embedded processor and visible copper traces. -->
+  <g transform="translate(494 289) rotate(6 52 52)" filter="url(#shadow)">
+    <rect width="108" height="111" rx="9" fill="#376c61" />
+    <g fill="none" stroke="#a6bc7a" stroke-width="2">
+      <path d="M12 16H32V35M96 16H78V35M12 91H32V77M96 91H78V77M8 56H31M77 56H101" />
+      <path d="M44 8V32M64 8V32M44 78V103M64 78V103" />
+    </g>
+    <rect x="31" y="32" width="47" height="47" rx="3" fill="#203139" stroke="#b4c3b8" stroke-width="3" />
+    <path d="M43 47L37 55L43 63M65 47L71 55L65 63M58 45L50 65" fill="none" stroke="#cddbd2" stroke-width="2" />
+    <circle cx="12" cy="12" r="4" fill="#d7b964" /><circle cx="96" cy="99" r="4" fill="#d7b964" />
+    <use href="#socket" x="40" y="100" />
+  </g>
+  <!-- A sensor board and a small light module. -->
+  <g transform="translate(715 291) rotate(-5 48 57)" filter="url(#shadow)">
+    <rect width="96" height="121" rx="10" fill="#376c61" />
+    <circle cx="48" cy="47" r="27" fill="#d0d7cd" />
+    <circle cx="48" cy="47" r="18" fill="#253b40" />
+    <g fill="#8caaa0"><circle cx="42" cy="41" r="3" /><circle cx="54" cy="41" r="3" /><circle cx="42" cy="53" r="3" /><circle cx="54" cy="53" r="3" /></g>
+    <path d="M25 85H71M25 92H55" stroke="#a6bc7a" stroke-width="2" />
+    <use href="#socket" x="-9" y="91" /><use href="#socket" x="34" y="-8" />
+  </g>
+  <g transform="translate(652 220) rotate(9 25 24)" filter="url(#shadow)">
+    <rect width="50" height="49" rx="7" fill="#376c61" />
+    <circle cx="25" cy="22" r="12" fill="#ffb900" />
+    <circle cx="25" cy="22" r="6" fill="#fff3b6" />
+  </g>
+  <!-- A notebook of ideas, rather than a corporate advertisement. -->
+  <g transform="translate(858 274) rotate(9 86 106)" filter="url(#shadow)">
+    <rect width="174" height="213" rx="5" fill="#fcfbf6" />
+    <path d="M20 0V213" stroke="#e1ad9c" />
+    <g stroke="#d9dfdf" stroke-width="1"><path d="M31 37H157M31 59H157M31 81H157M31 103H157M31 125H157M31 147H157M31 169H157M31 191H157" /></g>
+    <g fill="none" stroke="#55747a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="52" y="55" width="39" height="33" rx="3" />
+      <path d="M91 72H119V103H137M72 88V119H49V145M49 145H112M112 135V155M119 135V155M119 145H142" />
+      <circle cx="137" cy="103" r="7" />
+      <path d="M42 25H96M42 30H75M47 176L62 164L76 173L95 157L114 165L143 148" />
+    </g>
+    <g stroke="#758b86" stroke-width="3"><path d="M7 16H-5M7 43H-5M7 70H-5M7 97H-5M7 124H-5M7 151H-5M7 178H-5M7 199H-5" /></g>
+  </g>
+  <g transform="translate(1055 288) rotate(12)">
+    <rect width="9" height="171" rx="3" fill="#f2b63e" />
+    <path d="M0 171L4.5 188L9 171" fill="#c8a278" /><path d="M3 182L4.5 188L6 182" fill="#27343d" />
+    <rect width="9" height="15" rx="2" fill="#c97565" />
+  </g>
+  <text x="1170" y="605" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#65736b">Agent generated</text>
+</svg>
